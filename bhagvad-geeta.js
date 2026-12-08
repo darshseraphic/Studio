@@ -55,7 +55,7 @@ const bhagvadGeeta = {
 
         print(`system: fetching chapter ${chapter}, shlok ${shlok}...`);
 
-        const directUrl = `https://vedicscriptures.github.io/slok/${chapter}/${shlok}`;
+        const directUrl = `https://vedicscriptures.github.io/bhagavad-gita/${chapter}/${shlok}/`;
         let data = null;
 
         try {

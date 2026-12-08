@@ -58,7 +58,7 @@ The Bhagavad Geeta Reader allows users to explore chapters and individual shloks
 
 * **Tool Keyword**: `bhagvad`
 * **Default Prompt Context**: `${username}/bhagvad/geeta>` or `bhagvad/geeta>`
-* **Upstream Data API**: `https://vedicscriptures.github.io/slok/${chapter}/${shlok}`
+* **Upstream Data API**: `https://vedicscriptures.github.io/bhagavad-gita/${chapter}/${shlok}/`
 
 
 
@@ -80,7 +80,7 @@ The Bhagavad Geeta Reader allows users to explore chapters and individual shloks
   1. **Input Normalization**: Trims whitespace and extracts the command string.
   2. **Sub-string Filter**: Bypasses processing if input equals root keywords like `'geeta'`, `'bhagvad'`, or trailing slash variations.
   3. **Format Validation**: Splits input by `/`. Validates that exactly two numeric components exist using the regex `/^\d+$/`.
-  4. **API Request**: Performs an asynchronous `secureFetch()` request to `https://vedicscriptures.github.io/slok/${chapter}/${shlok}`.
+  4. **API Request**: Performs an asynchronous `secureFetch()` request to `https://vedicscriptures.github.io/bhagavad-gita/${chapter}/${shlok}/`.
   5. **Payload Validation**: Verifies HTTP response status (`res.ok`) and confirms presence of `data.slok`.
   6. **Text Formatting Engine**:
      * Applies `cleanWrap()` to format Sanskrit text and transliteration into clean, fixed-width blocks (max 74 characters wide) with uniform line indentation.
